@@ -1,0 +1,32 @@
+.body {
+  background-color: aquamarine;
+  font-family: sans-serif;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: 150px 150px 150px;
+  /*150pxの3列を作成(150pxのを3つ)*/
+  grid-template-rows: 80px 80px;
+  /*80pxの2列を作成*/
+  gap: 10px; /*要素間の余白(左右で計20pxになる)*/
+}
+/*grid-template-columnsの指定方法
+100px 100px:100pxを2列,150px 150px 150px:150pxを3列
+200px 100px:200pxを1列目に,100pxを2列目
+1fr 1fr:余った幅を均等に2分割(trは比率の単位のこと)*/
+.grid-item {
+  background-color: lightblue;
+  padding: 20px;
+}
+
+.asset-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+}
+
+.asset-card {
+  background-color: lightcoral;
+  padding: 30px;
+}

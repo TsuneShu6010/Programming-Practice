@@ -1,0 +1,95 @@
+.body {
+  background-color: aliceblue;
+  font-family: sans-serif;
+}
+
+/*repeat:列・行の繰り返し*/
+.container1 {
+  display: grid;
+  grid-template-columns: repeat(3, 150px);
+  /*grid-template-columns: 150px 150px 150px;と同じ意味である*/
+}
+
+.a {
+  background-color: lightblue;
+}
+.b {
+  background-color: lightcoral;
+}
+.c {
+  background-color: lightgreen;
+}
+
+/*最少と最大の幅を指定*/
+.container2 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(150px, 1 fr));
+  /*最少は150px,最大は1frを3つ*/
+}
+
+.d {
+  background-color: lightcyan;
+}
+.e {
+  background-color: lightsalmon;
+}
+.f {
+  background-color: lightseagreen;
+}
+
+/*演習問題*/
+/*全体のレイアウト*/
+.dashboard {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  /*特定の要素だけ複数列を使用させる*/
+  grid-template-rows: 70px 1fr 50px;
+  /*特定の要素だけ複数行を使用させる*/
+
+  grid-template-areas:
+    "header header"
+    "sidebar main"
+    "footer footer";
+  /*画面全体のレイアウトを設計
+    headerが2列分,sidebarとmain,footerが２列分で構成*/
+
+  gap: 10px;
+}
+/*各領域*/
+.header {
+  grid-area: header;
+  background-color: lightblue;
+  padding: 20px;
+}
+.sidebar {
+  grid-area: sidebar;
+  background-color: lightgreen;
+  padding: 20px;
+}
+.main {
+  grid-area: main;
+  background-color: white;
+  padding: 20px;
+}
+.footer {
+  grid-area: footer;
+  background-color: lightsalmon;
+  gap: 15px;
+}
+
+/*資産カード*/
+.asset-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.asset-card {
+  background-color: lightcoral;
+  padding: 20px;
+}
+
+.asset-list {
+  display: flex;
+  gap: 20px;
+}

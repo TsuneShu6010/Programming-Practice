@@ -1,0 +1,37 @@
+body {
+  background-color: whitesmoke;
+  font-family: sans-serif;
+}
+
+h1 {
+  background-color: darkblue;
+  color: white;
+  padding: 20px;
+}
+
+.box1 {
+  background-color: lightblue;
+  width: 80%;
+  max-width: 600px;
+}
+
+.box2 {
+  background-color: lightgreen;
+  width: 50%;
+  height: 150px;
+}
+
+.practice-box {
+  background-color: lightcoral;
+  width: 500px;
+  height: 200px;
+  border: 2px solid red;
+  padding: 20px;
+}
+
+.reseponsiv-box {
+  background-color: lightyellow;
+  max-width: 70%;
+  height: 700px;
+  padding: 20px;
+}

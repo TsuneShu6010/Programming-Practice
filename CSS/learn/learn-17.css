@@ -1,0 +1,39 @@
+body {
+  background-color: aliceblue;
+  font-family: sans-serif;
+}
+
+/*.item{
+    flex-grow:1;
+    flex-shrink:1;
+    flex-basis:200px;
+}を以下のようにする*/
+.item {
+  flex: 1 1 200px;
+  /*flex: grow shrink basis;の順で記述*/
+}
+
+.flex-container {
+  display: flex;
+  width: 600px;
+  padding: 20px; /*左右に20pxずつ➝40pxと考えること*/
+  background-color: white;
+}
+
+.flex-item {
+  padding: 20px;
+  margin: 5px;
+  background-color: lightblue;
+}
+
+.item1 {
+  flex: 1 1 100px;
+}
+
+.item2 {
+  flex: 2 1 100px;
+}
+
+.item3 {
+  flex: 1 1 100px;
+}

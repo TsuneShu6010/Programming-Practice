@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>html学習</title>
+  </head>
+  <body>
+    <h1>フォーム送信</h1>
+    <!--以下、学習内容
+  action:フォームの送信先指定,method:フォームの送信方法指定
+  get:urlに情報を付与して送信,post:リクエスト本文に情報を含めて送信-->
+    <h2>actionとmethod</h2>
+    <h3>get</h3>
+    <form action="/asset/search" method="get">
+      <label for="mouse">マウス</label>
+      <input type="text" id="mouse" name="mouse" />
+      <button type="submit">決定</button>
+    </form>
+    <!--特徴
+    ・URLに送信内容が表示、ブックマークしやすい
+    ・検索や絞り込みに適している・URLの長さに制限がある
+    ➝検索に適している-->
+    <br />
+    <h3>post</h3>
+    <form action="/asset" method="post">
+      <label for="asset-number">管理番号</label>
+      <input type="text" id="asset-number" name="asset-number" />
+
+      <label for="asset-name">機器名</label>
+      <input type="text" id="asset-name" name="asset-name" />
+
+      <button type="submit">登録</button>
+    </form>
+    <!--特徴
+    ・通常は送信内容はURLのクエリ文字列には表示されない
+    ・データ登録,更新に利用・getより多くのデータ送信時に用いる
+    ・ブラウザURLだけでは送信内容を確認できない
+    ➝登録,更新に適している-->
+    <br />
+    <h3>actionを省略した場合</h3>
+    <form>
+      <input type="text" name="asset" />
+      <button type="submit">送信</button>
+      <!--省略すると現在のページURLが送信先になる-->
+    </form>
+    <br />
+    <h2>nameとの関係</h2>
+    <form action="/asset/serch" method="get">
+      <input type="text" name="keyword" />
+      <button type="submit">検索</button>
+    </form>
+    <!--name=送信項目,入力値=送信内容-->
+    <br />
+
+    <h1>IT資産管理システム</h1>
+    <h2>機器検索</h2>
+    <form action="/assets/serch" method="get">
+      <label for="asset-number">管理番号</label>
+      <input type="text" id="asset-number" name="asset-number" />
+
+      <label for="asset-name">機器名</label>
+      <input type="text" id="asset-name" name="asset-name" />
+
+      <label for="status">使用状況</label>
+      <select name="status" id="status">
+        <option value="all">全て</option>
+        <option value="use">使用中</option>
+        <option value="sto">保管中</option>
+        <option value="rep">修理中</option>
+      </select>
+
+      <button type="submit">検索</button>
+    </form>
+  </body>
+</html>

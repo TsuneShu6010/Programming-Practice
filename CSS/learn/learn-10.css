@@ -1,0 +1,37 @@
+body{
+    font-family: sans-serif;
+}
+
+h1{
+    background-color: lightcoral;
+    padding: 20px;
+    margin: 10;
+}
+
+/*.box{
+    width: 200px;
+    height: 100px;
+    background-color: lightblue;
+    margin: 20px;
+}*/
+
+.testbox{
+    background-color: aqua;
+    margin-top: 10px;
+    margin-right: 20px;
+    margin-bottom: 30px;
+    margin-left: 40px;
+}
+
+.box1{
+    margin-bottom:  30px;
+}
+
+.box2{
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.box3{
+    margin-left: 50px;
+}

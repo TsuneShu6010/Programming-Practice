@@ -1,0 +1,47 @@
+body {
+  font-family: sans-serif;
+  background-color: azure;
+}
+.box {
+  display: block;
+  width: 200px;
+  height: 50px;
+  background-color: lightblue;
+  margin-bottom: 10px;
+}
+
+.item {
+  display: inline;
+  background-color: lightgreen;
+  margin-right: 10px;
+}
+
+.card {
+  display: inline-block;
+  width: 150px;
+  height: 100px;
+  background-color: lightcoral;
+  margin: 10px;
+}
+
+.block {
+  display: block;
+  width: 200px;
+  height: 50px;
+  background-color: lightblue;
+  margin-bottom: 10px;
+}
+
+.inline {
+  display: inline;
+  background-color: lightgreen;
+  margin-right: 10px;
+}
+
+.inline-block {
+  display: inline-block;
+  width: 150px;
+  height: 150px;
+  background-color: lightcoral;
+  margin: 10px;
+}

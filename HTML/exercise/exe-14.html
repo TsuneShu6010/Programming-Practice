@@ -1,0 +1,73 @@
+<!doctype html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>HTML学習</title>
+</head>
+
+<body>
+  <h1>IT資産管理</h1>
+  <form>
+    <fieldset>
+      <legend>基本情報</legend>
+      <label for="asset-number">管理番号</label>
+      <input
+        type="text"
+        id="asset-number"
+        name="asset-number"
+        placeholder="pc-001"
+        required
+      />
+      <label for="name">機器名</label>
+      <input type="text" minlength="3" maxlength="30" required />
+
+      <label for="number">数量</label>
+      <input type="text" min="1" max="100" />
+    </fieldset>
+
+    <br /><br />
+
+    <fieldset>
+      <legend>使用状況</legend>
+      <label for="use">使用中</label>
+      <input type="radio" id="use" name="status" value="use" />
+
+      <label for="use">保管中</label>
+      <input type="radio" id="use" name="status" value="use" />
+
+      <label for="use">修理中</label>
+      <input type="radio" id="use" name="status" value="use" />
+    </fieldset>
+
+    <br /><br />
+
+    <fieldset>
+      <legend>備考</legend>
+
+      <textarea></textarea>
+      <br />
+      <input type="text" value="登録済み" readonly />
+      <br />
+      <button type="submit">登録</button>
+    </fieldset>
+  </form>
+  <!--
+    入力必須項目に利用
+    <label for="asset-name">機器名</label>
+    <input type="text" id="asset-name" name="asset-name" required>
+    入力例・ヒント
+    <input type="text" name="asset-number" placeholder="例:pc-001">
+    入力数の制限
+    <input type="text" minlength="3" maxlength="20">
+    数値・日付の範囲指定
+    <input type="number" min="1" max="10">
+    入力形式の指定
+    <input type="text" pattern="[A-Z]{2}-[0-9]{3}">
+    閲覧のみ、編集不可
+    <input type="text" value="登録済み" readonly>
+    無効化
+    <input type="text" value="登録済み" display>
+    フォーム送信ボタン
+    <button type="submit">登録</button>
+    -->
+</body>

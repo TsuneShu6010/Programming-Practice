@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>HTML学習</title>
+  </head>
+  <body>
+    <h1>フォーム入力要素の応用</h1>
+    <h2>ラジオボタン</h2>
+    <p>使用状況</p>
+    <input type="radio" name="status" value="use" />
+    <label>使用中</label>
+
+    <input type="radio" name="status" value="store" />
+    <label>保管中</label>
+
+    <input type="radio" name="status" value="repair" />
+    <label>修理中</label>
+    <!--同じnameで指定=同じグループとして扱う,基本的に1つだけ選択-->
+
+    <h2>プルダウン</h2>
+    <label for="status">使用状況</label>
+    <select name="status" id="status">
+      <option value="use">使用中</option>
+      <option value="store">保管中</option>
+      <option value="repair">修理中</option>
+    </select>
+    <!--選択肢の表示形式(プルダウン形式で表示する)-->
+
+    <h2>textarea</h2>
+    <label for="memo">備考</label>
+    <textarea id="memo" name="memo" rows="4" cols="30"></textarea>
+    <!--rows:表示する行数,cols:表示する幅の目安-->
+
+    <h2>required(入力必須項目)</h2>
+    <label for="asset-name">機器名</label>
+    <input type="text" id="asset-name" name="asset-name" required />
+
+    <h2>plaintext(入力例の表示)</h2>
+    <input type="text" name="asset-name" placeholder="例:ThinkPad" />
+
+    <h1>実践問題</h1>
+    <form>
+      <label for="number">管理番号</label>
+      <input type="text" id="number" name="number" />
+      <br />
+
+      <label for="name">機器名</label>
+      <input type="text" id="name" name="name" />
+      <br />
+
+      <label for="select">機器分類</label>
+      <select name="select" id="select">
+        <option value="note">ノートPC</option>
+        <option value="desk">デスクトップPC</option>
+        <option value="mouse">マウス</option>
+        <option value="board">キーボード</option>
+      </select>
+      <br />
+
+      <p2>使用状況</p2>
+      <input type="radio" id="use" name="status" value="usr" />
+      <label for="use">使用中</label>
+      <input type="radio" id="store" name="status" value="store" />
+      <label for="store">保管中</label>
+      <input type="radio" id="repair" name="status" value="repair" />
+      <label for="repair">修理中</label>
+      <br />
+
+      <label for="memo">備考</label>
+      <textarea id="memo" name="memo" rows="4" cols="30"> </textarea>
+      <br />
+
+      <label for="input">入力欄(必須)</label>
+      <input type="text" id="input" name="input" required />
+      <br />
+
+      <label for="exa">記入例</label>
+      <input type="text" id="exa" name="exa" placeholder="例:ノートPC" />
+    </form>
+  </body>
+</html>

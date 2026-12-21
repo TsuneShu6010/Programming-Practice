@@ -1,0 +1,66 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewpoint" content="width=device-width,initial-scale=1.0" />
+    <title>HTML学習</title>
+  </head>
+
+  <body>
+    <h1>HTML表の基本</h1>
+    <!--全体と行(tr),見出し(th),データセル(td),表タイトル(caption)
+        ※表の見出し(thead),表のデータ部分(tbody),表の集計まとめ部分(tfroot)も追加
+        <table>
+            <caption>...</caption>
+            <thead>
+                <tr>
+                    <th>...</th>
+                </tr>    
+            <thead>
+            <tbody>
+                <tr>
+                    <td>...</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <th></th>
+                </tr>
+            </tfoot>
+        </table>
+        -->
+    <table>
+      <caption>
+        IT資産管理一覧
+      </caption>
+      <thead>
+        <tr>
+          <th>管理番号</th>
+          <th>機器名</th>
+          <th>機器種別</th>
+          <th>使用状況</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>PC-001</td>
+          <td>ThinkPad</td>
+          <td>ノートPC</td>
+          <td>使用中</td>
+        </tr>
+        <tr>
+          <td>PC-002</td>
+          <td>OptiPlex</td>
+          <td>デスクトップPC</td>
+          <td>保管中</td>
+        </tr>
+        <tr>
+          <td>PC-003</td>
+          <td>ノートPC</td>
+          <td>ProBook</td>
+          <td>修理中</td>
+        </tr>
+      </tbody>
+    </table>
+  </body>
+</html>

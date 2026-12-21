@@ -1,0 +1,19 @@
+body {
+  background-color: beige;
+  font-family: sans-serif;
+}
+
+h1 {
+  background-color: darkgreen;
+  color: white;
+  font-size: 50px;
+}
+
+h2 {
+  font-size: 28px;
+  font-weight: normal;
+}
+
+p {
+  font-size: 18px;
+}

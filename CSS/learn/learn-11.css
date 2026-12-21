@@ -1,0 +1,39 @@
+body {
+  font-family: sans-serif;
+}
+
+h1 {
+  background-color: aqua;
+}
+
+.box {
+  background-color: lightcoral;
+  width: 600px;
+  margin: 0 auto;
+}
+
+.card {
+  background-color: red;
+  text-align: center;
+}
+
+.profile {
+  width: 400px;
+  padding: 20px;
+  border: 2px solid blue;
+  text-align: center;
+  margin: 0 auto;
+  background-color: lightyellow;
+}
+
+.profile h3 {
+  background-color: lightgreen;
+}
+
+.profile {
+  font-size: 16px;
+}
+
+.socond {
+  margin-top: 30px;
+}

@@ -1,0 +1,63 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title></title>
+  </head>
+  <body>
+    <h1>会員登録フォーム</h1>
+    <form>
+      <label for="username">氏名:</label>
+      <input
+        type="text"
+        id="username"
+        name="username"
+        placeholder="氏名を入力してください"
+      />
+
+      <br /><br />
+      <label for="email">メールアドレス:</label>
+      <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="example@example.com"
+      />
+
+      <br /><br />
+      <label for="pass">パスワード:</label>
+      <input type="password" name="pass" minlength="8" maxlength="20" />
+
+      <br /><br />
+      <label for="age">年齢:</label>
+      <input type="number" name="age" min="18" max="65" />
+
+      <br /><br />
+      <label for="number">会員番号:</label>
+      <input type="text" name="number" value="変更できません" />
+
+      <br /><br />
+      <label for="menber">登録状態</label>
+      <input type="text" name="menber" value="登録済み" disabled />
+
+      <button type="submit">送信ボタン</button>
+    </form>
+
+    <!--<input type="email" placeholder="example@example.com">
+        入力欄にヒントを表示-->
+
+    <!--<input type="password" name="password" minlength="8">
+        入力する文字数の制限、minlength,maxlength(最大値と最小値)-->
+
+    <!--input type="number" name="age" min="1" max="120"
+        数値の入力範囲の制限-->
+
+    <!--<input type="text" name="code" pattern="[A-Za-z0-9]+">
+        入力形式の指定-->
+
+    <!--<input type="text" value="変更できません" disable>
+        <input type="text" value="変更できません" readonlry>
+        前者:入力欄を無効,後者:入力欄の値を編集できないようにする-->
+  </body>
+</html>

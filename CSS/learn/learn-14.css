@@ -1,0 +1,26 @@
+body {
+  background-color: aliceblue;
+  font-family: sans-serif;
+}
+
+.container-center {
+  display: flex;
+  justify-content: center;
+  /*以下要素の位置
+    flex-start:開始位置に配置,centr:中央に配置,end:終了位置に配置
+    space-between:最初と最後の要素を両端に配置*/
+  align-items: center;
+  /*交差軸方向の中央に配置*/
+  /*flex-direction: column;*/
+  height: 200px;
+}
+
+.container-practice {
+  display: flex;
+  justify-content: center;
+}
+
+.item {
+  background-color: aqua;
+  margin-right: 10px;
+}

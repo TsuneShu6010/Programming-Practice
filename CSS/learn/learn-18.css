@@ -1,0 +1,65 @@
+body {
+  background-color: aliceblue;
+  font-family: sans-serif;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  height: 200px;
+}
+.item1 {
+  align-self: flex-start;
+  order: 3;
+}
+.item2 {
+  align-self: flex-end;
+  order: 1;
+}
+.item3 {
+  order: 2;
+}
+/*align-selfの主な値
+・flex-start:交差軸の開始位置
+・center:交差軸の中央・flex-end:交差軸の終了位置
+・stretch:交差軸方向に引き延ばす・auto:親のalign-itemに引き継ぐ
+align-itemsはflexbox内の全要素に交差軸方向の配置を指定する
+上記は特定の要素のみ変更する
+*/
+/*order:表示順を変更する*/
+
+.align-container {
+  display: flex;
+  align-items: center;
+  height: 200px;
+  background-color: white;
+  gap: 10px;
+}
+.align-item {
+  padding: 20px;
+  background-color: lightblue;
+}
+.align-item2 {
+  align-self: flex-end;
+}
+
+.order-container {
+  display: flex;
+  gap: 10px;
+  background-color: white;
+  padding: 20px;
+}
+
+.order-item {
+  padding: 20px;
+  background-color: lightcoral;
+}
+.order1 {
+  order: 3;
+}
+.order2 {
+  order: 1;
+}
+.order3 {
+  order: 2;
+}

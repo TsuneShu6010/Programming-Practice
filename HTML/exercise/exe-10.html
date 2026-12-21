@@ -1,0 +1,62 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>問い合わせフォーム</title>
+  </head>
+
+  <body>
+    <h1>問い合わせフォーム</h1>
+
+    <!--複数選択から１つ選ぶ-->
+    <label for="form">問い合わせフォーム</label>
+    <select id="form" name="form">
+        <option value="html">HTMLについて</option>
+        <option value="css">CSSについて</option>
+        <option value="js">JavaScriptについて</option>
+        <option value="sql">SQLについて</option>
+    </select>
+
+    <!--複数選択から1つを選択-->
+        <p>連絡方法</p>
+        <input type="radio" id="email-contact" name="contact" value="email">
+        <label for="email-contact">メール</label>
+
+        <input type="radio" id="phone-contact" name="contact" value="phone">
+        <label for="phone-contact">電話</label>
+
+    <!--複数選択肢から複数選択する-->
+        <p>学習中のプログラミング言語</p>
+        <input type="checkbox" id="html" name="language" value="html">
+        <label for="html">HTML</label>
+
+        <input type="checkbox" id="css" name="language" value="css">
+        <label for="css">CSS</label>
+
+        <input type="checkbox" id="js" name="language" value="js">
+        <label for="js">JavaScript</label>
+
+        <input type="checkbox" id="sql" name="language" value="sql">
+        <label for="sql">SQL</label>
+
+    <!--入力欄、選択肢に対応する値を指定-->
+        <input type="radio" id="yes" name="answer" value="yes">
+        <label for="yes">はい</label>
+
+        <input type="radio" id="no" name="answer" value="no">
+        <label for="no">いいえ</label>
+
+    <!--関連するフォーム項目のグループ化と見出しの指定-->
+        <fieldest>
+            <legend>連絡方法</legeend>
+
+            <input type="radio" id="email" name="contact" value="email">
+            <label for="email">メール</label>
+
+            <input type="radio" id="phone" name="contact" value="phone">
+            <label for="phone">電話</label>
+        </fieldest>
+
+  </body>
+</html>

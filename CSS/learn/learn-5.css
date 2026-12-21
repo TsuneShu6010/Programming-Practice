@@ -1,0 +1,37 @@
+body {
+    background-color:whitesmoke;
+    font-family:sans-serif;
+}
+
+h1 {
+    background-color: darkblue;
+    color:white;
+    padding: 20px;
+}
+
+h2 {
+    font-size:30px;
+}
+
+p {
+    font-size: 15px;
+}
+
+.important{
+    color:red;
+    font-weight: bold;
+}
+
+.red {
+    color:red;
+}
+
+.blue {
+    color:blue;
+}
+
+.box {
+    background-color:lightblue;
+    padding: 20px;
+    border: 2px solid blue;
+}

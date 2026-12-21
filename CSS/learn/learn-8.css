@@ -1,0 +1,51 @@
+body {
+  background-color: whitesmoke;
+  font-family: sans-serif;
+}
+
+h1 {
+  background-color: darkred;
+  color: white;
+  padding: 20px;
+}
+
+.block-box {
+  background-color: lightblue;
+  width: 300px;
+  padding: 20px;
+}
+
+.inline-box {
+  display: inline;
+
+  background-color: lightcoral;
+  width: 300px;
+  padding: 100px;
+}
+
+.inline-block-box {
+  display: inline-block;
+
+  background-color: lightgreen;
+  width: 300px;
+  height: 100px;
+  padding: 100px;
+}
+
+.hidden-text {
+  display: none;
+}
+
+.card {
+  display: inline-block;
+
+  background-color: lightblue;
+  width: 250px;
+  height: 150px;
+  padding: 20px;
+  border: 2px solid blue;
+}
+
+.hidden-text2 {
+  display: none;
+}

@@ -1,0 +1,70 @@
+body {
+  background-color: aliceblue;
+  font-family: sans-serif;
+}
+
+.container {
+  display: flex;
+  /*padding: 10px;*/
+  /*width: 300px;*/
+}
+
+.item {
+  width: 150px;
+  /*flex-shrink: 1;*/
+  flex-basis: 200px; /*基本サイズを指定する*/
+}
+
+/*.item1 {
+  flex-grow: 1; あまりのスペースを利用
+}
+.item2 {
+    width: 150;
+  flex-shrink: 1; 要素を縮小する
+}
+.item3 {
+  flex-grow: 1;
+} */
+
+.grow-container {
+  display: flex;
+  padding: 600px;
+}
+.grow-item {
+  padding: 20px;
+  background-color: lightblue;
+  margin: 5px;
+}
+.item1 {
+  /*flex-grow: 1;*/
+  flex-basis: 200px;
+}
+.item2 {
+  /*flex-grow: 2;*/
+  flex-basis: 100px;
+}
+.item3 {
+  /*flex-grow: 1;*/
+  flex-basis: 150px;
+}
+
+.grow-container2 {
+  display: flex;
+  padding: 300px;
+}
+.grow-item2 {
+  padding: 20px;
+  background-color: aquamarine;
+  margin: 5px;
+}
+.item4 {
+  width: 150px;
+}
+.item5 {
+  width: 150px;
+  flex-shrink: 1;
+}
+.item6 {
+  width: 150px;
+  flex-shrink: 2;
+}

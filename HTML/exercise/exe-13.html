@@ -1,0 +1,84 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>HTML学習</title>
+  </head>
+
+  <body>
+    <!--<h1>fieldsetとlegendの例</h1>
+    <p>以下の方法も入れて例を記述</p>
+    <ul>
+      <li>ラジオボタンのグループ化</li>
+      <li>selectの使用</li>
+    </ul>
+
+    <h2>フォーム例</h2>
+    <form>
+      <fieldset>
+        <legend>機器の基本情報</legend>
+
+        <label for="asset-number">管理番号</label>
+        <input type="text" id="asset-number" name="asset-number" />
+        <br />
+        <label for="asset-name">機器名</label>
+        <input type="text" id="asset-name" name="asset-name" />
+
+        <legend>使用状況</legend>
+        <input type="radio" id="id-use" name="id-use" value="id-use" />
+        <label for="id-use">使用中</label>
+
+        <input type="radio" id="storage" name="storage" value="storage" />
+        <label for="storage">保管中</label>
+
+        <input type="radio" id="repair" name="repair" value="repair" />
+        <label for="repair">修復中</label>
+      </fieldset>
+    </form>-->
+    <h1>IT資産管理システム</h1>
+    <form>
+      <fieldset>
+        <legend>基本情報</legend>
+        <label for="number">管理番号</label>
+        <input type="text" id="number" name="number" />
+
+        <label for="name">機器名</label>
+        <input type="text" id="name" name="name" />
+
+        <label for="form">機器種別</label>
+        <select id="form" name="form">
+          <option value="pc">デスクトップPC</option>
+          <option value="notepc">ノートPC</option>
+          <option value="moniter">モニター</option>
+          <option value="keybord">キーボード</option>
+          <option value="mouse">マウス</option>
+        </select>
+      </fieldset>
+      <br />
+      
+      <fieldset>
+        <legend>使用状況</legend>
+        <input type="radio" id="use" name="status" value="use" />
+        <label for="use">使用中</label>
+
+        <input type="radio" id="storage" name="status" value="storage" />
+        <label for="storage">保管中</label>
+
+        <input type="radio" id="repair" name="status" value="repair" />
+        <label for="repair">修復中</label>
+      </fieldset>
+      <br />
+      <fieldset>
+        <legend>購入情報</legend>
+        <h2>購入日</h2>
+        <input type="date" />
+
+        <h2>保証期間</h2>
+        <input type="date" />
+      </fieldset>
+      <br />
+      <button type="submit">登録</button>
+    </form>
+  </body>
+</html>

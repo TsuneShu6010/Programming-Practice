@@ -1,0 +1,32 @@
+body{
+    background-color: whitesmoke;
+    font-family: sans-serif;
+}
+
+h1{
+    background-color: darkblue;
+    color:white;
+    padding: 20px;
+}
+
+.red-box h2{
+    background-color: lightcoral;
+    color:red;
+}
+
+.red-box p{
+    color: darkred;
+}
+
+.blue-box h2{
+    background-color: lightblue;
+    color:blue;
+}
+
+.bule-box p{
+    color:darkblue;
+}
+
+.box > p{
+    color:red;
+}

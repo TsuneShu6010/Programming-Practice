@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>HTML学習</title>
+  </head>
+  <body>
+    <h1>フォーム入力</h1>
+    <!--
+        form:フォーム全体を定義する
+        input:ユーザが入力する要素,以下種類
+        ・text:文字列・number:数値・email:メールアドレス
+        ・password:パスワード
+        ・checkbox:複数選択可能なチェックボックス
+        ・radio:選択肢から1つ選択・submit:送信ボタン
+        label:入力項目名を示す
+        -->
+    <form>
+      <label for="name">氏名を入力</label>
+      <input type="text" id="name" name="name" />
+      <button type="submit">決定</button>
+    </form>
+
+    <h2>演習課題</h2>
+    <h2>IT資産登録フォーム</h2>
+    <form>
+      <fieldset>
+        <label for="Number">管理番号</label>
+        <input type="text" id="Number" name="number" />
+
+        <label for="Name">機器名</label>
+        <input type="text" id="Name" name="name" />
+
+        <br />
+        <label>機器分類</label>
+        <input type="checkbox" id="notepc" name="type" value="ノートPC" />
+        <label for="notepc">ノートPC</label>
+
+        <input type="checkbox" id="deskpc" name="type" value="デスクトップPC" />
+        <label for="deskpc">デスクトップPC</label>
+
+        <input type="checkbox" id="moniter" name="type" value="モニター" />
+        <label for="moniter">モニター</label>
+
+        <input type="checkbox" id="board" name="type" value="キーボード" />
+        <label for="board">キーボード</label>
+
+        <input type="checkbox" id="mouse" name="type" value="マウス" />
+        <label for="mouse">マウス</label>
+
+        <br />
+        <label for="Status">使用状況</label>
+        <input type="text" id="Status" name="status" />
+
+        <br />
+        <button type="submit">登録</button>
+        <button type="reset">リセット</button>
+      </fieldset>
+    </form>
+  </body>
+</html>
